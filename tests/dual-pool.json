@@ -1,0 +1,8 @@
+{
+  "format":"storage-lab-capacity","version":1,
+  "hardware":[{"id":"s","name":"Server","nvme":24,"hdd":0}],
+  "pools":[
+    {"id":"write","name":"Write","media":"nvme","alloc":{"s":12},"driveTB":3.84,"spares":0,"raid":"raidz2","width":6,"recordKiB":128,"ashift":12,"swapGiB":2,"fillPct":80},
+    {"id":"read","name":"Read","media":"nvme","alloc":{"s":12},"driveTB":3.84,"spares":0,"raid":"raidz1","width":6,"recordKiB":128,"ashift":12,"swapGiB":2,"fillPct":80}
+  ]
+}

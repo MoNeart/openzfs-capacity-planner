@@ -1,0 +1,26 @@
+.pool-editor{padding:16px 18px;margin-bottom:12px}
+.pool-heading{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:end;margin-bottom:12px}
+.pool-name input{height:44px;font-size:19px}
+.pool-config-row{display:grid;grid-template-columns:minmax(105px,.7fr) minmax(130px,.9fr) minmax(105px,.65fr) minmax(150px,1fr) minmax(110px,.7fr);gap:10px}
+.pool-config-row .field{gap:5px}
+.pool-config-row .field input,.pool-config-row .field select{height:43px;font-size:15px;padding:0 11px}
+.pool-config-row .input-wrap{height:43px}
+.pool-config-row .input-wrap input{height:41px}
+.pool-assignments{margin-top:13px;padding-top:12px;border-top:1px solid var(--line)}
+.pool-assignments>span{display:block;font-size:14px;font-weight:700;margin-bottom:7px}
+.pool-assignments>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:10px}
+.pool-assignments .field{gap:5px}
+.pool-assignments .field input{height:43px;font-size:15px}
+.pool-editor>.hint{margin:8px 0 0}
+.pool-editor .vdev-strip{margin-top:13px}
+.pool-editor .vdev-strip div{padding:12px 14px}
+.pool-editor .pool-fill{margin-top:14px;padding-bottom:15px}
+.pool-editor details{margin-top:14px}
+.bay-row{padding:14px 0}
+.bay-label{margin:9px 0 7px}
+.bay-grid{display:grid;grid-template-columns:repeat(auto-fill,14px);gap:4px;align-content:start}
+.bay-grid span{width:14px;height:14px;border:1px solid rgba(23,33,31,.18)}
+.bay-grid .empty{background:#d3d4cf;border-color:#c1c2bc}
+.legend .empty-key{background:#d3d4cf;border:1px solid #c1c2bc}
+@media(max-width:850px){.pool-config-row{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.pool-heading{grid-template-columns:1fr}.pool-heading .quiet{justify-self:start}.pool-config-row{grid-template-columns:1fr}.bay-grid{grid-template-columns:repeat(auto-fill,13px);gap:3px}.bay-grid span{width:13px;height:13px}}
